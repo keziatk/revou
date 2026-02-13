@@ -1,0 +1,139 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* NAVBAR */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#fff;
+    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#007bff;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(120deg,#007bff,#00c6ff);
+    color:white;
+}
+
+.hero h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+/* PROFILE */
+.profile{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.cities{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.circle{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:3px solid #007bff;
+    margin:auto;
+    transition:.3s;
+}
+
+.city:hover .circle{
+    transform:scale(1.1);
+}
+
+/* CONTACT */
+.contact{
+    padding:60px 20px;
+    background:#fff;
+}
+
+.form-container{
+    display:flex;
+    gap:40px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+form{
+    width:300px;
+    display:flex;
+    flex-direction:column;
+}
+
+input, textarea{
+    margin-bottom:15px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+button{
+    padding:10px;
+    border:none;
+    background:#007bff;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+.result{
+    width:300px;
+    border:1px solid #ddd;
+    padding:20px;
+    border-radius:10px;
+    background:#f9fafc;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    background:#111;
+    color:white;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h1{
+        font-size:1.8rem;
+    }
+}
